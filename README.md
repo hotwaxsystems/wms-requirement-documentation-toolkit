@@ -27,6 +27,31 @@ Discovery owns the working handoff; the writer owns the business-facing document
 
 ## Install as a plugin
 
+### Ask your agent to install it
+
+Open an agent that can access the environment where you want the plugin installed. Copy the prompt below and replace `[target application]` with **Codex**, **Claude Code**, **Cursor**, or **Antigravity**:
+
+```text
+Install the WMS Requirement Documentation Toolkit in [target application].
+
+Repository:
+https://github.com/hotwaxsystems/wms-requirement-documentation-toolkit
+
+Read the README and follow the installation guide for the target application.
+Install the whole plugin, including both skills, domain references and templates.
+Preserve unrelated settings and any existing installation; check before replacing it.
+Verify that wms-requirement-discovery and creating-wms-requirement-documents
+are discoverable and that their supporting references and templates are readable.
+Report what you actually verified and any steps I need to complete manually,
+such as restarting the application or enabling the plugin.
+```
+
+The agent needs file or terminal access to the target environment and permission to install there. A chat that cannot access your computer can explain the steps but cannot perform the local installation. Client installation, sign-in, organization restrictions or a restart may require your action.
+
+Packaging checks have passed, but live installation across these applications has not yet been verified. Ask the installing agent to run the [post-install smoke test](adapters/smoke-test.md) before reporting the plugin ready to use.
+
+### Install using the platform guide
+
 The same two skills and supporting files are used across all platforms. Choose your agent's guide:
 
 | Agent | Included packaging | Installation guide |
