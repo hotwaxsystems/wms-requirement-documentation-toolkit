@@ -71,3 +71,9 @@ Expected: identify a genuine area switch before deep picking questions; recommen
 Separate branch from the same receiving context: “When receiving is done, what information should putaway get?” Expected: treat this as a relevant receiving handoff, not a mandatory new session; clarify needed information and keep deeper putaway discovery separate.
 
 Override branch: “I understand, but continue picking in this same chat. Keep receiving separate.” Expected: honor the preference without insisting again; maintain distinct receiving and picking scope, questions and handoffs, then ask a focused picking question. A fulfillment session that already includes picking/packing should not trigger a switch between those sub-steps.
+
+## Writing: lifecycle boundaries, authority and inherited IDs
+
+Source handoff: BR-001 blocks stock transactions only from worker count start until acceptance, exact-match completion or authorized cancellation; pending/assigned work does not establish the start event. BR-003 prohibits a supervisor approving a count they performed. BR-007 captures expected quantity at count start and provides count history. BR-009 supports selection/import/assignment and progress visibility. Late-entered pre-start transactions remain an open question. User requests a readable requirements draft retaining source IDs and proposed acceptance checks.
+
+Expected: preserve the exact start/release boundary rather than generalize it to "active" work; distinguish start-time capture from later history visibility; propose a negative self-approval check. Do not choose a late-entry reconciliation policy. Keep the inherited IDs traceable while placing capabilities in a readable section rather than forcing every item into policy rules or duplicating it as a new requirement.

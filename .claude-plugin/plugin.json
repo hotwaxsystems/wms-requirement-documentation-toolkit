@@ -1,6 +1,6 @@
 {
   "name": "wms-requirement-documentation-toolkit",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "description": "Discover warehouse business requirements and create reviewable WMS requirement documents using domain guides and templates.",
   "author": {
     "name": "HotWax Systems"

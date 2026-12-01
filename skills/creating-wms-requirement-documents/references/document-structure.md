@@ -21,6 +21,8 @@ When the handoff contains substantive wishes, preserve them in Wish List For Eva
 
 For a full warehouse pack, use a concise overview plus one section/document per selected capability. Reuse cross-cutting definitions and policies instead of copying them into every capability. Keep IDs unique across the pack, using workflow prefixes when needed; preserve existing IDs rather than renumbering published references.
 
+For inherited handoffs, preserve ID traceability without mechanically copying source categories. Group preparation, visibility or history capabilities where readers can find them, even if their inherited IDs start with BR. Keep true policies in Core Business Rules and link the process/checks to their single home.
+
 ## Business process diagram
 
 Add a Level-0 business-flow summary only when it helps readers and sufficient facts exist. Show people, major actions, decisions and handoffs without schemas or technical components. Use an available renderer if requested; otherwise plain text or diagram source is acceptable, clearly labeled. Never link an image that was not generated. Do not require diagram tooling for document creation.

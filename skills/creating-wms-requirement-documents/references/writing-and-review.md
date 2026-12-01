@@ -8,6 +8,8 @@ Keep a single home for each requirement. A rule constrains behavior; a process s
 
 Use bold full ID headings, a blank line, then prose. Examples: **BR-001: Over-Receipt Limit**, **BPS-002: Record Delivered Quantities**, **OQ-001: Inspection Release Authority**. Related IDs may appear on a separate helper line. Preserve existing IDs on edits.
 
+Preserving an inherited ID does not require preserving its source heading or category. A handoff may have assigned BR IDs to preparation, visibility or history capabilities. Keep those IDs traceable while moving the content to an appropriate capability/process/supporting section, without creating a duplicate requirement. If IDs must change for a combined pack, preserve a source-to-document mapping. Present long field inventories as grouped bullets when that aids review.
+
 Use natural punctuation, avoiding em dashes and mechanical phrases such as "this section captures". Do not invent roles, approval records, legal obligations, rollout phases or source provenance. User-supplied format and terminology take precedence over these defaults.
 
 ## What belongs in the document
@@ -23,6 +25,8 @@ Do not automatically classify all interfaces, access or performance topics as de
 - **Applicability:** Test "all", "always" and "never" against product class, facility, location, order type and handling unit. Cold, lot-tracked and perishable are not synonyms.
 - **Consistency:** Compare holds with availability, counts with intervening movements, reservations with transfers, and cancellation with physical picked stock. Resolve contradictions or retain them explicitly as questions.
 - **Numbers:** Check arithmetic, cumulative partial quantities, units and boundary examples. Do not make arbitrary percentages or timings mandatory.
+- **Lifecycle fidelity:** Compare each acceptance precondition with the rule's exact trigger, scope and release outcome. Do not replace "when the worker starts" with ambiguous "active", "open" or "assigned" work. Distinguish an initial selection/export from a later snapshot capture or visibility event. If timing is unresolved, keep it open instead of choosing a sequence.
+- **Control evidence:** Proposed checks should cover consequential explicit prohibitions as well as successful authorized actions, such as a person attempting to approve their own count. State observable business outcomes without selecting the enforcement mechanism. Recording a start-time balance and displaying history need separate coverage when their timing matters.
 - **Completeness:** For selected workflows, cover trigger/retrigger, responsible actor, normal outcome, consequential exceptions, authority, history and relevant neighbors. Do not add every optional warehouse feature.
 - **Duplication:** Remove repeated policies and repeated acceptance scenarios that add no distinct check.
 - **Readability:** Omit empty sections, unresolved placeholders and template instructions. An unanswered substantive question belongs in Open Questions.
