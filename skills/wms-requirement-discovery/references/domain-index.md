@@ -13,6 +13,7 @@ These are discovery guides, not universal requirements or claims about a product
 | [People and visibility](people-and-visibility.md) | Work assignment, attribution, productivity, incentives and operational reporting |
 | [Supporting requirements](supporting-requirements.md) | Business needs for systems, devices, access, performance, rollout and commercial delivery |
 | [Terminology](terminology.md) | Terms have multiple meanings or must remain consistent across workflows |
+| [Domain clarification](domain-clarification.md) | Identity, container/product/lot relationships, quantity scope or lifecycle meaning affects a requirement |
 | [Discovery method](discovery-method.md) | Structuring follow-up questions and acceptance examples |
 | [Session continuity](session-continuity.md) | Pausing, resuming, changing rules or updating a handoff |
 

@@ -33,3 +33,9 @@ These are initial behavioral evaluations in the available agent environment. The
 Compared the discovery entry point with the source `grilling-with-docs` at the revision recorded in NOTICE. Added explicit reported-defect/verification distinctions, variable-policy maintenance/default probes, and affected-artifact tracking. See [the comparison](source-comparison.md) for retained and deliberately excluded behaviors.
 
 In the post-refinement evaluation, the agent retained Site A zero and Site B 2% as distinct confirmed targets, described today's 5% as an unverified operator report identified as a defect by Purchasing, left Site C and the no-value/default outcome unanswered, distinguished supervisor maintenance from policy-decision authority, and listed receiving requirements/training as inaccessible follow-ups. It paused without further questions and did not claim to write files in a no-write evaluation. Static package and skill validation also passed.
+
+## Domain clarification reference, version 0.2.1
+
+The pre-change pallet/availability scenario already distinguished a wooden base, stock label, lot and eligibility meanings without imposing a one-to-one relationship or inspection policy. The new supporting reference makes this method explicit and extends it to identity scope, relationships, quantity scope, lifecycle and ownership; no additional user-facing skill was added.
+
+A resume evaluation using the reference merged confirmed stock-group identity, permitted mixed products and Quality-controlled inspection eligibility. It removed answered OQ-001, narrowed OQ-002/OQ-003, retained unanswered split-label and lot-scope decisions, and paused. It did not infer mixed lots from mixed products, new labels on every split, or global label uniqueness. The evaluator reported no material reference gap. Package validation, eight validator tests and discovery skill validation passed.

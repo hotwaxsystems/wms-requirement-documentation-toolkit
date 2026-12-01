@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "wms-requirement-documentation-toolkit",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Discover warehouse business requirements and create reviewable WMS requirement documents using domain guides and templates.",
   "author": {
     "name": "HotWax Systems"

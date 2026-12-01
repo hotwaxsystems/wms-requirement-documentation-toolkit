@@ -21,3 +21,5 @@ Use these as starting definitions to confirm, not as a substitute for the organi
 | Kit / BOM / work order | Product grouping, component definition and assembly authorization may support different kit-to-stock/order models. |
 
 Record resolved local meanings in the handoff glossary. Preserve the user's terminology when it is clear; do not introduce internal product/framework vocabulary.
+
+When definitions alone are insufficient, use [domain clarification](domain-clarification.md) to test identity, relationships, quantity scope and changes over time with a concrete warehouse example.

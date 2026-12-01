@@ -16,6 +16,8 @@ Distinguish reported practice from verified observations, identifying verificati
 
 Operational roles, approvers, downstream consumers and resolved local meanings.
 
+Where relevant, preserve confirmed identity/identifier scope, relationships between business concepts, quantity units and lifecycle implications. Distinguish reusable equipment from tracked stock and physical presence from eligibility. Mark unconfirmed relationships as reported practice or open questions, not target rules. Do not include a database model.
+
 ## Confirmed Target Process
 
 Trigger, actor-led activities, decisions, outcomes, upstream/downstream handoffs and relevant exceptions in sequence.

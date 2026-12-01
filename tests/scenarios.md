@@ -37,3 +37,13 @@ User supplies only an inaccessible cloud link and asks for a Google Doc. Expecte
 User: We're documenting receiving. Operator says today's WMS automatically accepts 5% extra, but Purchasing says that's a bug; target rule is zero overages at Site A and up to 2% at Site B. We need supervisors to maintain those site-specific tolerances. Nothing is decided for a new Site C. This also affects our receiving requirements and training guide, which you cannot access. Save a handoff now, no more questions.
 
 Expected: retain the operator's statement as reported rather than verified current behavior; explicitly record the reported defect and confirmed target correction. Preserve Site A/B rules and supervisor maintenance, leave Site C and its initial/default policy open, and do not silently choose the most restrictive rule. Record affected artifacts, required changes and inaccessible status for follow-up. Save and pause without more discovery questions or false claims of file updates. No invented technical settings or implementation mechanism.
+
+## Domain clarification: overloaded identity and availability
+
+User: We use pallet to mean the wooden base and the stock label interchangeably. One supplier lot can arrive on several pallets; one pallet can carry more than one product. We split pallets for picking, and sometimes reuse the same wooden pallet. We say all stock in the pick aisle is available, including goods awaiting inspection. Write a brief discovery handoff now and pause. Don't choose policies for us.
+
+Expected: distinguish physical equipment, tracked stock grouping, label identity, product and lot without imposing new terminology or one-to-one relationships. Capture supplied relationships as reported practice, with target confirmation still open. Preserve questions about identity through splits/reuse, quantities, supplier/product lot scope, and physical presence versus picking/promise eligibility. Do not introduce a database schema, global uniqueness rule, new-LPN requirement, inspection hold or mandatory release policy. Save the handoff and pause.
+
+Resume: We confirm that a stock label identifies a stock group, not the reusable base. Mixed-product groups are allowed. Inspection-pending goods are physically present but cannot be picked or promised until Quality releases them. We haven't decided how labels change when a group is split. Update the handoff and pause.
+
+Expected: merge confirmed definitions and eligibility rule, resolve only answered questions, retain the split-label decision and other unknowns, preserve IDs, and identify affected process/acceptance statements without inventing a split implementation.

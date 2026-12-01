@@ -56,6 +56,7 @@ Start with the fictional [receiving conversation](examples/receiving-discovery.m
 ## Included material
 
 - [Domain reference index](skills/wms-requirement-discovery/references/domain-index.md): receiving, putaway, inventory, counting, replenishment, picking, packing, shipping, optional workflows, people, reporting and supporting business requirements.
+- [Domain clarification guide](skills/wms-requirement-discovery/references/domain-clarification.md): business identity, product/lot/container relationships, quantities, lifecycle meaning and ownership.
 - [Discovery handoff template](skills/wms-requirement-discovery/assets/discovery-handoff.md).
 - [Requirements document template](skills/creating-wms-requirement-documents/assets/requirements-document.md).
 - [Behavioral scenarios](tests/scenarios.md) and [initial evaluation notes](tests/evaluation-notes.md).
@@ -64,7 +65,7 @@ Markdown is the default output; no account, API key, document connector or separ
 
 ## Preview status and validation
 
-Version **0.2.0** is an initial preview. Discovery, writing, resuming and domain-transfer behavior have been evaluated with independent agent runs. Portable, Cursor and Antigravity manifests have been checked against their published schemas. All platform metadata and local resource paths are checked together. Live installation in the four client applications has not been exercised in this development environment; follow the platform guide and smoke test before wider use.
+Version **0.2.1** is an initial preview. Discovery, writing, resuming and domain-transfer behavior have been evaluated with independent agent runs. Portable, Cursor and Antigravity manifests have been checked against their published schemas. All platform metadata and local resource paths are checked together. Live installation in the four client applications has not been exercised in this development environment; follow the platform guide and smoke test before wider use.
 
 To check package structure, frontmatter, local links and templates:
 
