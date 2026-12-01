@@ -51,3 +51,14 @@ A post-change run produced a 574-word document separating current process/softwa
 The pre-change store-order scenario already preserved four distinct views. The new reference, discovery instructions and both templates make that structure explicit and maintain it across the discovery-to-document boundary.
 
 The discovery agent saved a 389-word handoff preserving email/Excel/printed picks as reported practice, missed orders as unmeasured pain, queue plus supervisor release as confirmed target, and AI/robotics as unassessed wishes. A separate writing agent used that actual handoff, not a reconstructed ideal brief, to save a 615-word vendor-facing document. Both saved artifacts were inspected. The document preserved BR/OQ IDs, current operating details and target controls; kept wishes outside agreed requirements; and did not invent an intake mechanism, ROI, later phase, or claim the queue resolves every cause. Both skill validations, package checks and eight validator tests passed.
+
+## End-to-end consistency review, version 0.2.4
+
+Two independent review passes checked workflow instructions and package/docs/examples. The core as-is/pain/to-be/wish-list flow, resume behavior and multi-workflow ID traceability were consistent. Four concrete refinements were made:
+
+- Clarified that business work queues are valid requirements; only unselected technical mechanisms such as message queues are omitted. This resolves a wording ambiguity, not a previously demonstrated loss of a requirement.
+- Added explicit reported as-is context to the shipped receiving requirements example, without inventing incident data.
+- Made package validation reject broken or escaping declared skill paths.
+- Made package validation detect Claude marketplace version drift and Codex inline/compatibility presentation drift.
+
+The four new validator regression cases failed before implementation and passed afterward, bringing the suite to 12 tests. A writing probe retained the visible order work queue while leaving unselected Kafka messaging outside normative requirements. It also merged receiving and picking inputs with overlapping BR-001/AC-001 IDs using workflow-qualified references, without restarting discovery or marking unreviewed inventory excluded. Live host installation remains a separate check.

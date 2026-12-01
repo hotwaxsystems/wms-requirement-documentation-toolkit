@@ -36,6 +36,25 @@ def validate(root):
     for name, data in manifests.items():
         if data.get('version') != manifests.get('plugin.json', {}).get('version'):
             errors.append(f'{name}: version mismatch with portable manifest')
+        if 'skills' in data:
+            paths = data['skills']
+            paths = [paths] if isinstance(paths, str) else paths
+            if not isinstance(paths, list) or any(not isinstance(p, str) for p in paths):
+                errors.append(f'{name}: invalid declared skill paths')
+                continue
+            for target in paths:
+                resolved = (root / target).resolve()
+                if not resolved.is_relative_to(root):
+                    errors.append(f'{name}: skill path outside package: {target}')
+                elif not target.startswith('./') or not resolved.is_dir():
+                    errors.append(f'{name}: invalid or missing skill path: {target}')
+                elif not any(resolved.rglob('SKILL.md')):
+                    errors.append(f'{name}: declared skill path contains no skills: {target}')
+
+    inline = manifests.get('plugin.json', {}).get('extensions', {}).get('com.openai', {})
+    compat = manifests.get('.codex-plugin/plugin.json', {})
+    if inline.get('interface') != compat.get('interface'):
+        errors.append('Codex presentation mismatch between inline and compatibility manifests')
 
     for name in ('.agents/plugins/marketplace.json', '.claude-plugin/marketplace.json'):
         try:
@@ -44,6 +63,8 @@ def validate(root):
             if len(entries) != 1 or entries[0].get('name') != 'wms-requirement-documentation-toolkit':
                 errors.append(f'{name}: missing toolkit marketplace entry')
             for entry in entries:
+                if 'version' in entry and entry['version'] != manifests.get('plugin.json', {}).get('version'):
+                    errors.append(f'{name}: marketplace version mismatch with plugin')
                 source = entry.get('source')
                 target = source.get('path') if isinstance(source, dict) else source
                 if not isinstance(target, str) or not target.startswith('./'):

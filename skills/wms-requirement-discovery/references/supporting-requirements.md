@@ -2,7 +2,7 @@
 
 Include relevant needs in a requirements document; do not discard them merely because implementation will involve technology. Capture outcome, owner, scope and buyer-supplied target, then defer mechanisms to design.
 
-- **Systems and reconciliation:** What information is exchanged, what business event triggers the handoff, who owns each record, what happens after duplicate or missing updates, and who resolves discrepancies? Do not select APIs, queues, schemas or middleware.
+- **Systems and reconciliation:** What information is exchanged, what business event triggers the handoff, who owns each record, what happens after duplicate or missing updates, and who resolves discrepancies? Do not select API mechanisms, message queues, database schemas or middleware. Business work queues and required information remain legitimate requirements.
 - **Access and audit:** Who may view, act, approve and override at each facility? Which changes need history and how long must it be retained under the buyer's policy? Do not invent a retention duration or authentication product.
 - **Devices and usability:** Relevant scanners, printers, labels, languages, units, accessibility needs and supported work environments. What should happen when a device or connection fails? Identify exact offline tasks rather than assume every transaction can run offline.
 - **Performance and resilience:** Users and transactions at normal/peak load, measurable response targets, operating hours, interruption tolerance and recovery expectations. Ask for targets or record them open; do not assume 99.99% uptime or arbitrary latency.

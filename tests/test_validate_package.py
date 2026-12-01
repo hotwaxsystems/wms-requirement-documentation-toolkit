@@ -101,6 +101,46 @@ class PackageValidationTests(unittest.TestCase):
             path.write_text(json.dumps(data))
             self.assertTrue(any('marketplace path' in e for e in validate(root)))
 
+    def test_detects_broken_declared_skill_path(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.fixture(root)
+            path = root / '.cursor-plugin/plugin.json'
+            data = json.loads(path.read_text())
+            data['skills'] = './missing-skills/'
+            path.write_text(json.dumps(data))
+            self.assertTrue(any('skill path' in e for e in validate(root)))
+
+    def test_rejects_declared_skill_path_outside_package(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.fixture(root)
+            path = root / '.codex-plugin/plugin.json'
+            data = json.loads(path.read_text())
+            data['skills'] = ['../outside-skills']
+            path.write_text(json.dumps(data))
+            self.assertTrue(any('skill path outside package' in e for e in validate(root)))
+
+    def test_detects_marketplace_version_drift(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.fixture(root)
+            path = root / '.claude-plugin/marketplace.json'
+            data = json.loads(path.read_text())
+            data['plugins'][0]['version'] = '9.0.0'
+            path.write_text(json.dumps(data))
+            self.assertTrue(any('marketplace version mismatch' in e for e in validate(root)))
+
+    def test_detects_codex_presentation_drift(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.fixture(root)
+            path = root / 'plugin.json'
+            data = json.loads(path.read_text())
+            data['extensions'] = {'com.openai': {'interface': {'displayName': 'Changed'}}}
+            path.write_text(json.dumps(data))
+            self.assertTrue(any('presentation mismatch' in e for e in validate(root)))
+
 
 if __name__ == '__main__':
     unittest.main()

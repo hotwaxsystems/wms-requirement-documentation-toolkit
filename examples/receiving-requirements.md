@@ -2,7 +2,13 @@
 
 ## Business Need
 
-Two warehouses need to receive ambient spare parts against enterprise resource planning (ERP) purchase orders (POs), prevent unauthorized extra quantities and reconcile accepted quantities with Purchasing. Lot, serial and expiry tracking are not required for the selected goods. Putaway and other workflows have not yet been reviewed.
+### As-Is Process And Software Context
+
+The business reports that two warehouses receive ambient spare parts against enterprise resource planning (ERP) purchase orders (POs). Receiving staff scan product barcodes and enter case quantities. This describes current practice, not an independently verified software capability.
+
+### Required Improvement And Scope
+
+The business wants to prevent unauthorized extra quantities and reconcile accepted quantities with Purchasing. No specific over-receipt incidents, root cause or quantified impact were supplied. The rules below describe the confirmed target rather than imply that every current control already works that way. Lot, serial and expiry tracking are not required for the selected goods. Putaway and other workflows have not yet been reviewed.
 
 ## Actors
 

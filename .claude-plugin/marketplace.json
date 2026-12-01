@@ -8,7 +8,7 @@
       "name": "wms-requirement-documentation-toolkit",
       "source": "./",
       "description": "Discover warehouse business requirements and create reviewable WMS requirement documents using domain guides and templates.",
-      "version": "0.2.3"
+      "version": "0.2.4"
     }
   ]
 }
