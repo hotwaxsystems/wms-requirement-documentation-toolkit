@@ -10,6 +10,8 @@ Business outcome, selected workflow/sites/products, desired output, reviewed ver
 
 Supplied material and concise locators; what each actually establishes. Separate reported current behavior from desired behavior. Note inaccessible material and conflicts.
 
+Preserve supplied operational challenges, current-software gaps, manual workarounds, affected teams and business consequences so the writer can explain why change is needed. Keep measurements and suspected causes qualified; unknown frequency, effort or root cause stays unknown.
+
 Distinguish reported practice from verified observations, identifying verification scope only when evidence exists. Record whether reported problems are intended behavior, defects to correct or desired improvements; do not treat a defect as a future rule.
 
 ## Actors And Terminology

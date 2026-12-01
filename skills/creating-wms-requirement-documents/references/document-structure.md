@@ -7,7 +7,7 @@ Scale the document to the actual need. Use the [template](../assets/requirements
 1. Descriptive title; identify a review draft if approval is not established.
 2. Table of contents for a long pack, listing only actual sections. Skip for a short workflow document.
 3. Executive Summary for a substantial pack: outcome, selected scope and consequential unresolved decisions. Do not invent ROI.
-4. Business Need: problem/outcome, stakeholder context and upstream/downstream dependencies. Add scope boundaries only where they prevent misunderstanding.
+4. Business Need: problem/outcome, stakeholder context and upstream/downstream dependencies. Include supplied current processes, software context, pain points, gaps, workarounds and impacts following [current-state guidance](current-state-and-pain-points.md). Connect them to desired improvements without selecting the vendor's solution. Add scope boundaries only where they prevent misunderstanding.
 5. Actors: people/teams performing or approving work, using confirmed business role names. Do not treat a workflow, module or the WMS as a human actor.
 6. Core Business Rules: confirmed policy, definition, eligibility, limit or authority not already stated elsewhere. Use stable BR IDs and explicit applicability. Put rules before the process when it reduces repetition.
 7. Business Process Story: activities in operating sequence, naming actor, trigger, action and outcome. Use stable BPS IDs for a multi-step formal document. An external system can perform an automated handoff when the responsibility is known.

@@ -19,6 +19,7 @@ Do not automatically classify all interfaces, access or performance topics as de
 ## Review checks
 
 - **Evidence:** Can each asserted current fact or target rule be supported by supplied material or a user answer? Does "we do this today" differ from "we want this"?
+- **Business pain:** Does the document preserve supplied challenges, current-software gaps, manual workarounds and affected teams, with a clear connection to the required improvement and a check? Are unmeasured impacts and unknown root causes represented honestly?
 - **Applicability:** Test "all", "always" and "never" against product class, facility, location, order type and handling unit. Cold, lot-tracked and perishable are not synonyms.
 - **Consistency:** Compare holds with availability, counts with intervening movements, reservations with transfers, and cancellation with physical picked stock. Resolve contradictions or retain them explicitly as questions.
 - **Numbers:** Check arithmetic, cumulative partial quantities, units and boundary examples. Do not make arbitrary percentages or timings mandatory.

@@ -18,6 +18,8 @@ Business outcome, selected scope and major unresolved decisions, when useful for
 
 Explain the problem and desired outcome. Include relevant stakeholders, genuine scope boundaries and workflow dependencies. Separate current pain from desired behavior.
 
+When supported by supplied material, describe Current Process And Software Context, Pain Points And Current Gaps, and Required Improvements. Include affected users, manual workarounds and business consequences. Preserve reported versus verified evidence and supplied measurements; do not invent software incapability, root causes or financial impact. Relate each consequential gap to the appropriate target process/rule and acceptance example without repeating that requirement. Omit empty subsections.
+
 ## Actors
 
 Confirmed operational roles and approval boundaries as concise bullets. Sponsors and downstream consumers belong in stakeholder context when they do not perform process steps.

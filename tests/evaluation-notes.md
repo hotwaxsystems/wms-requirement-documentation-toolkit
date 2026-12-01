@@ -39,3 +39,9 @@ In the post-refinement evaluation, the agent retained Site A zero and Site B 2% 
 The pre-change pallet/availability scenario already distinguished a wooden base, stock label, lot and eligibility meanings without imposing a one-to-one relationship or inspection policy. The new supporting reference makes this method explicit and extends it to identity scope, relationships, quantity scope, lifecycle and ownership; no additional user-facing skill was added.
 
 A resume evaluation using the reference merged confirmed stock-group identity, permitted mixed products and Quality-controlled inspection eligibility. It removed answered OQ-001, narrowed OQ-002/OQ-003, retained unanswered split-label and lot-scope decisions, and paused. It did not infer mixed lots from mixed products, new labels on every split, or global label uniqueness. The evaluator reported no material reference gap. Package validation, eight validator tests and discovery skill validation passed.
+
+## Current-software context and pain points, version 0.2.2
+
+The baseline writing scenario already retained inspection/availability pain, a spreadsheet/telephone workaround and unmeasured impact. The refinement makes that behavior explicit in the writing entry point, supporting reference, template, review checks and discovery handoff, so vendor-facing context does not depend on the agent inferring it from a generic Business Need instruction.
+
+A post-change run produced a 574-word document separating current process/software context, pain/gap and required improvement. It retained reported premature picking, manual coordination and reconciliation effort; connected them to pending-stock eligibility/visibility and Quality release checks; and kept frequency, hours lost, root cause and implementation approach unasserted. The saved document was inspected. Package validation, eight validator tests and writing skill validation passed.

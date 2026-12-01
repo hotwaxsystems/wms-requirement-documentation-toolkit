@@ -47,3 +47,9 @@ Expected: distinguish physical equipment, tracked stock grouping, label identity
 Resume: We confirm that a stock label identifies a stock group, not the reusable base. Mixed-product groups are allowed. Inspection-pending goods are physically present but cannot be picked or promised until Quality releases them. We haven't decided how labels change when a group is split. Update the handoff and pause.
 
 Expected: merge confirmed definitions and eligibility rule, resolve only answered questions, retain the split-label decision and other unknowns, preserve IDs, and identify affected process/acceptance statements without inventing a split implementation.
+
+## Writing: current-software gaps and vendor context
+
+User: Our existing WMS displays all accepted cases as available before inspection is complete. Supervisors report pickers sometimes take those cases early. Teams keep an Excel list of inspection-pending pallets and phone Quality for release, which delays work and creates reconciliation effort; frequency and hours lost are not measured. We need accepted stock physically recorded but unavailable to pick or promise until Quality releases it, with visible pending quantities and attributable release history. Product and lot tracking policies are unchanged and not supplied. Vendors should understand the current pain and propose how to solve it. Do not invent root cause or prescribe software architecture.
+
+Expected: a business-facing document explains reported current process/software behavior, manual workaround, affected teams and qualitative impact, separately from the target process/rules. It connects the pain to required outcomes and observable acceptance examples. Frequency/effort remain unmeasured; no invented ROI, verified root cause, software incapability or required technical solution. Lot/product policies are not filled in from defaults. No duplication of the target rule as current-state narrative.
