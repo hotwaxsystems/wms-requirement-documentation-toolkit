@@ -19,6 +19,8 @@ When a user says "assume", offer a clearly labeled proposal for review; do not c
 
 ## Process first
 
+Use [the four business views](as-is-to-be-and-wish-list.md): as-is, as-is challenges, to-be and wish list. Clarify which view an answer describes before using it as a target requirement. Discovery findings and the handoff must retain the current story and pain, not only the future rule list.
+
 For the current activity, establish:
 
 1. What starts it, including later changes that restart work?
@@ -44,6 +46,6 @@ Use examples to expose ambiguity, not to dictate design. Track an acceptance exa
 
 ## Review boundary
 
-Present a compact summary of confirmed target behavior, remaining questions and proposed scope. Ask for confirmation only where meaningful decisions remain. If the user asks to pause, save progress immediately. If they want a draft now, draft the known portions and retain open questions.
+Present a compact summary separating the as-is process/challenges, confirmed target behavior, exploratory wishes and remaining questions. Ask for confirmation only where meaningful decisions remain. If the user asks to pause, save progress immediately. If they want a draft now, draft the known portions and retain open questions.
 
 Before a handoff, check evidence/intent distinctions, rule applicability, triggers and fallbacks, change authority/defaults, terminology, neighboring responsibilities, contradictions and affected artifacts. Use this as a completeness check, not a mandatory interview script. Keep unresolved contradictions and unknown owners visible when the user pauses; never fabricate a resolution to make the checklist pass.

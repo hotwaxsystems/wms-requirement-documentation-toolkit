@@ -45,3 +45,9 @@ A resume evaluation using the reference merged confirmed stock-group identity, p
 The baseline writing scenario already retained inspection/availability pain, a spreadsheet/telephone workaround and unmeasured impact. The refinement makes that behavior explicit in the writing entry point, supporting reference, template, review checks and discovery handoff, so vendor-facing context does not depend on the agent inferring it from a generic Business Need instruction.
 
 A post-change run produced a 574-word document separating current process/software context, pain/gap and required improvement. It retained reported premature picking, manual coordination and reconciliation effort; connected them to pending-stock eligibility/visibility and Quality release checks; and kept frequency, hours lost, root cause and implementation approach unasserted. The saved document was inspected. Package validation, eight validator tests and writing skill validation passed.
+
+## As-is, challenges, to-be and wishes, version 0.2.3
+
+The pre-change store-order scenario already preserved four distinct views. The new reference, discovery instructions and both templates make that structure explicit and maintain it across the discovery-to-document boundary.
+
+The discovery agent saved a 389-word handoff preserving email/Excel/printed picks as reported practice, missed orders as unmeasured pain, queue plus supervisor release as confirmed target, and AI/robotics as unassessed wishes. A separate writing agent used that actual handoff, not a reconstructed ideal brief, to save a 615-word vendor-facing document. Both saved artifacts were inspected. The document preserved BR/OQ IDs, current operating details and target controls; kept wishes outside agreed requirements; and did not invent an intake mechanism, ROI, later phase, or claim the queue resolves every cause. Both skill validations, package checks and eight validator tests passed.

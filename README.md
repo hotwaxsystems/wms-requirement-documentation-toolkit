@@ -12,7 +12,7 @@ We created this plugin to give those conversations a warehouse-specific structur
 
 ## How it helps you
 
-Start with what you know. You can describe your operation in your own words or provide process documents, meeting notes and existing requirements. The discovery skill helps you work through one workflow at a time, using practical examples to uncover details that a broad feature checklist can miss.
+Start with what you know. You can describe your operation in your own words or provide process documents, meeting notes and existing requirements. The discovery skill helps you work through one workflow at a time, using practical examples to uncover details that a broad feature checklist can miss. It clarifies the as-is process, challenges in that process, confirmed to-be needs and wish-list ideas still under consideration, preserving those distinctions in the handoff and requirements document.
 
 The plugin gives the agent guardrails for that work: keep current practice separate from desired behavior, clarify ambiguous terms, surface conflicting answers, and leave unanswered decisions open. It guides the agent to ask focused questions rather than assume every warehouse follows the same policies. Your team remains responsible for confirming the rules and reviewing the resulting document.
 

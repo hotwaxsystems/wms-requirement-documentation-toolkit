@@ -5,6 +5,7 @@ These are discovery guides, not universal requirements or claims about a product
 | Topic | Read when |
 | --- | --- |
 | [Warehouse context](warehouse-context.md) | Establishing scope, facilities, product classes, volumes and system responsibilities |
+| [As-is, to-be and wish list](as-is-to-be-and-wish-list.md) | Separating today's workflow and challenges from confirmed future needs and exploratory wishes |
 | [Receiving and putaway](receiving-and-putaway.md) | Inbound deliveries, inspection, receipt posting, pallet identity and storage placement |
 | [Inventory and counting](inventory-and-counting.md) | Balances, holds, movement, traceability, transfers, consolidation and counts |
 | [Replenishment](replenishment.md) | Moving reserve stock to picking or production locations |

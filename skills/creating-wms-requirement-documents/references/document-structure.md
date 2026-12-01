@@ -17,6 +17,8 @@ Scale the document to the actual need. Use the [template](../assets/requirements
 11. Out Of Scope: actual exclusions, deferred scope only when confirmed, and responsibility boundaries. Unreviewed topics do not belong here.
 12. Open Questions: OQ IDs, unresolved choice/conflict, impact and known decision owner. A review draft can contain these; do not include blank sections or fabricated answers.
 
+When the handoff contains substantive wishes, preserve them in Wish List For Evaluation before Open Questions. They remain distinct from confirmed to-be rules and actual exclusions; do not silently promote or discard them. The as-is process/challenges stay in Business Need, while the Business Process Story describes the confirmed target. If a target is still proposed, identify that status and its unresolved decisions.
+
 For a full warehouse pack, use a concise overview plus one section/document per selected capability. Reuse cross-cutting definitions and policies instead of copying them into every capability. Keep IDs unique across the pack, using workflow prefixes when needed; preserve existing IDs rather than renumbering published references.
 
 ## Business process diagram

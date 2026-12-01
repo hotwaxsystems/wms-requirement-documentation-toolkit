@@ -6,13 +6,17 @@ Adapt this outline; remove these instructions from the output. Omit sections wit
 
 Business outcome, selected workflow/sites/products, desired output, reviewed versus unreviewed areas and genuine exclusions.
 
-## Evidence And Current Practice
+## Evidence And As-Is Process
 
 Supplied material and concise locators; what each actually establishes. Separate reported current behavior from desired behavior. Note inaccessible material and conflicts.
 
-Preserve supplied operational challenges, current-software gaps, manual workarounds, affected teams and business consequences so the writer can explain why change is needed. Keep measurements and suspected causes qualified; unknown frequency, effort or root cause stays unknown.
+Describe how work happens now, including relevant tools and handoffs. Put the detailed challenges and workarounds in the next section so the writer receives both the current flow and its pain without duplication.
 
 Distinguish reported practice from verified observations, identifying verification scope only when evidence exists. Record whether reported problems are intended behavior, defects to correct or desired improvements; do not treat a defect as a future rule.
+
+## As-Is Challenges And Workarounds
+
+Describe supplied pain points, current-software/process gaps, workarounds, affected teams and impacts. Keep detailed pain here rather than duplicate it above. Link consequential challenges to intended outcomes where supported; preserve uncertainty about causes or measurements.
 
 ## Actors And Terminology
 
@@ -20,9 +24,11 @@ Operational roles, approvers, downstream consumers and resolved local meanings.
 
 Where relevant, preserve confirmed identity/identifier scope, relationships between business concepts, quantity units and lifecycle implications. Distinguish reusable equipment from tracked stock and physical presence from eligibility. Mark unconfirmed relationships as reported practice or open questions, not target rules. Do not include a database model.
 
-## Confirmed Target Process
+## Confirmed To-Be Process
 
 Trigger, actor-led activities, decisions, outcomes, upstream/downstream handoffs and relevant exceptions in sequence.
+
+Explain what the business confirmed should stay, change or stop compared with the as-is process. If the future process is only proposed, label it unconfirmed and keep it outside confirmed rules. Do not invent a target process when only wishes were discussed.
 
 ## Confirmed Business Rules
 
@@ -34,9 +40,9 @@ For variable policies, preserve the confirmed maintenance owner, applicability, 
 
 Concrete inputs and expected business outcomes linked to the applicable rule/process. Mark proposed checks for review if not agreed.
 
-## Suggestions For Review
+## Wish List And Options For Evaluation
 
-Only useful unconfirmed alternatives, with their implications. If a suggestion blocks a required decision, track its question below.
+Preserve the user's unassessed aspirations separately from agent suggestions and confirmed to-be requirements. Record the intended benefit and priority/scope decision only when supplied. Do not invent a phase or promise delivery. If an item blocks a required decision, track its question below.
 
 ## Open Questions And Conflicts
 

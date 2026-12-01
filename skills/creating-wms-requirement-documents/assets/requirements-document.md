@@ -18,7 +18,7 @@ Business outcome, selected scope and major unresolved decisions, when useful for
 
 Explain the problem and desired outcome. Include relevant stakeholders, genuine scope boundaries and workflow dependencies. Separate current pain from desired behavior.
 
-When supported by supplied material, describe Current Process And Software Context, Pain Points And Current Gaps, and Required Improvements. Include affected users, manual workarounds and business consequences. Preserve reported versus verified evidence and supplied measurements; do not invent software incapability, root causes or financial impact. Relate each consequential gap to the appropriate target process/rule and acceptance example without repeating that requirement. Omit empty subsections.
+When supported by supplied material, describe As-Is Process And Software Context, As-Is Challenges And Workarounds, and Required Improvements. Include affected users and business consequences. Preserve reported versus verified evidence and supplied measurements; do not invent software incapability, root causes or financial impact. Relate consequential gaps to the target process/rule and acceptance check without repeating requirements. Omit empty subsections.
 
 ## Actors
 
@@ -31,6 +31,8 @@ Use BR IDs for confirmed policies, definitions, limits and eligibility. State pr
 ## Business Process Story
 
 Use BPS IDs for activities in sequence. Name actor, trigger/action, information recorded or decided and business outcome. Refer to a rule instead of repeating its full text.
+
+Make clear this is the confirmed to-be process. Current operating steps belong in as-is context unless the business also confirmed them for the future.
 
 ## Exceptions And Alternate Scenarios
 
@@ -47,6 +49,10 @@ Use REQ IDs only for selected needs that span activities and cannot be expressed
 ## Out Of Scope
 
 Actual confirmed exclusions or boundaries only. Do not treat missing discussion as exclusion or invent a later phase.
+
+## Wish List For Evaluation
+
+Include substantive user aspirations that remain unassessed, separately from confirmed requirements. Preserve their purpose and supplied priority/scope status; do not assign them a phase or delivery commitment. Identify agent suggestions as such. Omit this section when no useful wish-list context was supplied.
 
 ## Open Questions
 

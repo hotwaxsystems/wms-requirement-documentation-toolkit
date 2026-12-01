@@ -18,6 +18,8 @@ For an existing handoff, read it first, preserve confirmed facts and IDs, and as
 
 ## Discover one workflow
 
+Clarify the [as-is process, its challenges, to-be process and wish list](references/as-is-to-be-and-wish-list.md). Keep confirmed future needs separate from exploratory wishes and agent suggestions. Preserve these views in the handoff so the writer can explain the change to vendors.
+
 Use [discovery method](references/discovery-method.md). Clarify trigger, actors, sequence, information recorded, outcome, rules, failures, fallback, approvals, visibility, neighboring responsibilities and an acceptance example. For variable rules, ask applicability, maintenance authority and initial/default policy. Use [terminology](references/terminology.md) for definitions; when identity, relationships, quantity scope or lifecycle meaning is ambiguous, read [domain clarification](references/domain-clarification.md). Preserve confirmed meanings and relationships in the handoff without designing schemas.
 
 Do not make every reference question mandatory. Tailor by product, facility and handling model. Never infer FEFO, whole-pallet-only movement, quarantine, mandatory lot capture, tolerances, or specific roles from industry convention. Keep unconfirmed proposals open, even when asked to "fill in sensible defaults."

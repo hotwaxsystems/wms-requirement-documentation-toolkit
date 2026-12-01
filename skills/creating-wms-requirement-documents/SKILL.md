@@ -17,7 +17,7 @@ Read [document structure](references/document-structure.md), [writing and review
 
 ## Draft or revise
 
-1. State business outcome, scope and stakeholders. When supplied, document current processes/software, challenges, gaps, workarounds and business impact using [current-state guidance](references/current-state-and-pain-points.md). Connect that context to required improvements so vendors understand the pain; do not invent root causes or metrics. Distinguish sponsors, operational actors and downstream consumers.
+1. State business outcome, scope and stakeholders. Carry the handoff's as-is process, challenges, gaps, workarounds and impacts into the document using [current-state guidance](references/current-state-and-pain-points.md). Distinguish confirmed to-be requirements from wish-list items for evaluation. Connect pain to required improvements without invented causes or metrics. Distinguish sponsors, actors and downstream consumers.
 2. Write confirmed policies once in Core Business Rules. Describe actor-led work in Business Process Story, referencing a rule when useful instead of restating it as another requirement.
 3. Add exceptions only when they contribute distinct behavior. Capture measurable acceptance examples against the relevant activity/rule; label unagreed checks as proposed.
 4. Include business requirements for handoffs, access, devices, reporting, performance or delivery rights when selected. Preserve explicitly supplied technical constraints as constraints, not as an invented design. Omit technical proposals such as queues, tables and APIs from the business document; retain them separately in working context if needed.
