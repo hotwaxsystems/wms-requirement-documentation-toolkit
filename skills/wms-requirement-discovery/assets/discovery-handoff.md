@@ -4,7 +4,7 @@ Adapt this outline; remove these instructions from the output. Omit sections wit
 
 ## Goal And Scope
 
-Business outcome, selected workflow/sites/products, desired output, reviewed versus unreviewed areas and genuine exclusions.
+Business outcome, active business area, selected workflow/sites/products, desired output, reviewed versus unreviewed areas and genuine exclusions. Keep another area's newly supplied context separate as unreviewed follow-up; it does not automatically extend the active scope.
 
 ## Evidence And As-Is Process
 
@@ -51,6 +51,8 @@ Stable OQ IDs, unresolved decision, impact, competing statements if any, and own
 ## Review And Resume
 
 What the user reviewed, what remains unreviewed, artifact/version context, and the next focused question. Recommend `creating-wms-requirement-documents` when drafting is requested or useful; do not claim approval.
+
+When recommending a new-area session, retain this area's unfinished questions and provide a focused starter prompt with relevant shared context and real handoff references. Do not claim a new chat was created. Honor an explicit preference to continue in the same chat, using distinct area records.
 
 ## Affected Artifacts
 

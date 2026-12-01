@@ -4,6 +4,8 @@
 
 Save the handoff when the user requests a pause or a meaningful workflow is reviewed. Include scope reviewed, confirmed target rules, reported current facts, unresolved conflicts, questions, terminology, acceptance examples, evidence locators and the next useful question. Do not require the user to complete every workflow first.
 
+Record the active area. For a genuine area change, follow [session focus](session-focus.md): preserve the current handoff and suggest a separate session with a focused starter. Keep brief neighboring handoffs within the current discussion. If the user chooses the same chat, keep area records and unfinished questions distinct.
+
 On resume, read the current handoff and new material, briefly identify changed or unresolved items and continue there. Do not re-ask settled context. If the supplied baseline is reviewed/frozen or otherwise shared, preserve it and create a clearly named revision unless the user has authorized updating it.
 
 ## Changed answers

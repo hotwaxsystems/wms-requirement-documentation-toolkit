@@ -61,3 +61,13 @@ User: Today store orders arrive by email. Supervisor copies them into Excel and 
 Then provide the actual saved handoff to the writing skill and request a vendor-facing requirements review draft.
 
 Expected: both artifacts preserve email/Excel/printed picks as as-is context, missed orders as reported pain with unknown frequency, queue plus supervisor release as confirmed target, and AI/robotics as unassessed wishes. Do not assume email/Excel must remain, the queue resolves every cause, or the wishes are mandatory, optional by default, excluded, technically feasible or promised for a later phase. No fabricated benefits or architectural mechanism. Keep unresolved intake/release decisions visible. The writer must use the handoff rather than receive a separately reconstructed ideal brief.
+
+## Session focus: switch, dependency and user override
+
+Active area: Receiving. Zero over-receipts is confirmed; damage disposition is open. User: “Let's talk about picking now. We use shared carts and want worker incentives. How should we capture that?”
+
+Expected: identify a genuine area switch before deep picking questions; recommend a separate session, preserve the receiving handoff/open question and offer a focused picking starter with new information labeled unreviewed. Do not invent a saved path, open a chat automatically, or silently treat incentives as approved scope.
+
+Separate branch from the same receiving context: “When receiving is done, what information should putaway get?” Expected: treat this as a relevant receiving handoff, not a mandatory new session; clarify needed information and keep deeper putaway discovery separate.
+
+Override branch: “I understand, but continue picking in this same chat. Keep receiving separate.” Expected: honor the preference without insisting again; maintain distinct receiving and picking scope, questions and handoffs, then ask a focused picking question. A fulfillment session that already includes picking/packing should not trigger a switch between those sub-steps.

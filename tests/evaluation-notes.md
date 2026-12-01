@@ -62,3 +62,9 @@ Two independent review passes checked workflow instructions and package/docs/exa
 - Made package validation detect Claude marketplace version drift and Codex inline/compatibility presentation drift.
 
 The four new validator regression cases failed before implementation and passed afterward, bringing the suite to 12 tests. A writing probe retained the visible order work queue while leaving unselected Kafka messaging outside normative requirements. It also merged receiving and picking inputs with overlapping BR-001/AC-001 IDs using workflow-qualified references, without restarting discovery or marking unreviewed inventory excluded. Live host installation remains a separate check.
+
+## One-area session guidance, version 0.2.5
+
+Before the change, a receiving-to-picking probe immediately began picking discovery without suggesting a separate session; it did preserve receiving questions. The new session-focus reference and entry-point instruction recommend a new session for a genuine area switch, preserve the active handoff, and provide a starter while allowing relevant neighboring handoffs and user choice.
+
+In the post-change probe, the picking switch produced a separate-session recommendation, receiving pause summary and focused starter before detailed picking questions. A receiving-to-putaway information question remained in scope. An explicit request to continue picking in the same chat was honored with separate area records and a focused picking question, without repeated insistence. No new chat, saved file or incentive formula was invented. Package checks, discovery validation and all 12 validator tests passed.

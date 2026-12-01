@@ -17,5 +17,6 @@ These are discovery guides, not universal requirements or claims about a product
 | [Domain clarification](domain-clarification.md) | Identity, container/product/lot relationships, quantity scope or lifecycle meaning affects a requirement |
 | [Discovery method](discovery-method.md) | Structuring follow-up questions and acceptance examples |
 | [Session continuity](session-continuity.md) | Pausing, resuming, changing rules or updating a handoff |
+| [Session focus](session-focus.md) | Choosing one active area, distinguishing dependencies from switches, and recommending a separate session |
 
 For a full requirements pack, offer a workflow coverage review. Let the business select applicable topics. Mark unreviewed topics as unreviewed, not excluded or unsupported. A reference list is not evidence of scope approval.

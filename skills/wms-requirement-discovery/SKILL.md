@@ -10,7 +10,7 @@ Help business users explain how their warehouse needs to operate. Discover busin
 ## Start or resume
 
 1. Read supplied material before asking questions. State unavailable sources honestly; request an export or pasted text when needed. Never imply an inaccessible link was reviewed.
-2. Establish the goal, current versus desired operation, scope, and relevant workflow. Do not ask users to classify a session already clearly about requirements. Load [warehouse context](references/warehouse-context.md) and only the workflow files selected through [the domain index](references/domain-index.md).
+2. Establish the goal and one active business area, such as receiving or fulfillment. Use [session focus](references/session-focus.md): recommend a new session for a genuine area switch, preserving the current handoff; keep brief dependency questions in scope and honor explicit same-chat preference. Load [warehouse context](references/warehouse-context.md) and only relevant files from [the domain index](references/domain-index.md).
 3. Summarize established information briefly, then ask one focused question at a time, unless the user prefers a small batch. Start with contradictions or decisions affecting stock, scope, or authority. Explain choices using concrete warehouse examples without selecting the policy for the user.
 4. Distinguish **reported current practice**, **confirmed target rule**, **suggestion**, and **open question**. Label verified observations separately from reports, and identify reported defects or desired improvements. Ask whether current behavior is intended when unclear. Plausible defaults, urgency, and example policies are not confirmation.
 
