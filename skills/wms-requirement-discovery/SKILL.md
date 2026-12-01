@@ -12,13 +12,13 @@ Help business users explain how their warehouse needs to operate. Discover busin
 1. Read supplied material before asking questions. State unavailable sources honestly; request an export or pasted text when needed. Never imply an inaccessible link was reviewed.
 2. Establish the goal, current versus desired operation, scope, and relevant workflow. Do not ask users to classify a session already clearly about requirements. Load [warehouse context](references/warehouse-context.md) and only the workflow files selected through [the domain index](references/domain-index.md).
 3. Summarize established information briefly, then ask one focused question at a time, unless the user prefers a small batch. Start with contradictions or decisions affecting stock, scope, or authority. Explain choices using concrete warehouse examples without selecting the policy for the user.
-4. Distinguish **reported current practice**, **confirmed target rule**, **suggestion**, and **open question**. A report of current behavior does not automatically approve it as the future requirement. Plausible defaults, urgency, and example policies are not confirmation.
+4. Distinguish **reported current practice**, **confirmed target rule**, **suggestion**, and **open question**. Label verified observations separately from reports, and identify reported defects or desired improvements. Ask whether current behavior is intended when unclear. Plausible defaults, urgency, and example policies are not confirmation.
 
 For an existing handoff, read it first, preserve confirmed facts and IDs, and ask only about gaps or changes. Follow [session continuity](references/session-continuity.md). Do not overwrite a reviewed baseline without authorization; create a revised copy if needed.
 
 ## Discover one workflow
 
-Use [discovery method](references/discovery-method.md). Clarify trigger, actors, sequence, information recorded, outcome, business rules, exceptions, approvals, visibility, upstream/downstream ownership, and a concrete acceptance example. Define ambiguous terms through [terminology](references/terminology.md).
+Use [discovery method](references/discovery-method.md). Clarify trigger, actors, sequence, information recorded, outcome, rules, failures, fallback, approvals, visibility, neighboring responsibilities and an acceptance example. For variable rules, ask applicability, maintenance authority and initial/default policy. Define ambiguous terms through [terminology](references/terminology.md).
 
 Do not make every reference question mandatory. Tailor by product, facility and handling model. Never infer FEFO, whole-pallet-only movement, quarantine, mandatory lot capture, tolerances, or specific roles from industry convention. Keep unconfirmed proposals open, even when asked to "fill in sensible defaults."
 
@@ -28,6 +28,6 @@ Business needs for interfaces, permissions, devices, performance and reporting b
 
 Summarize the workflow and rules for review before changing topic. Review confirmation covers only the stated items, not the entire project. If the user requests a draft before discovery is complete, produce a clearly identified review draft with questions; do not invent agreement or block useful drafting.
 
-At a requested pause, completed workflow or session handoff, adapt [the handoff template](assets/discovery-handoff.md). Preserve evidence, conflicts, open-question owners if known, reviewed scope, and the next question. Unknown owners remain unknown. Merge answers into their natural sections and remove resolved questions.
+At a pause or session handoff, adapt [the handoff template](assets/discovery-handoff.md). Preserve evidence, conflicts, known owners, reviewed scope, affected artifacts and the next question. Unknown owners remain unknown. Merge answers into their natural sections and remove resolved questions. Do not delay a requested pause to resolve every gap.
 
 Discovery owns saving and updating the handoff; do not invoke the writer merely to preserve a session. For a business-facing requirements document, use the companion `creating-wms-requirement-documents` skill when available; otherwise provide the handoff for a later session. Markdown is the portable default. Use connected document tools only when available and authorized, and verify the actual output.

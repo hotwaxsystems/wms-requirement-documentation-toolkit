@@ -10,6 +10,8 @@ On resume, read the current handoff and new material, briefly identify changed o
 
 Merge an answer into the relevant process, rule and example. Remove the resolved question from the active list; preserve decision history only if useful. If a rule changes, preserve its ID and revise affected examples and terms. Search the available pack for dependent statements; report inaccessible dependent artifacts as follow-ups rather than claim to update them.
 
+Keep a compact affected-artifacts list in the handoff when changes have dependents. Identify each known document, handoff, diagram, training guide or other artifact; the rule/term/example that must change; and whether it was updated, remains to be reviewed, or is inaccessible. Use known paths/titles only, without inventing a complete artifact inventory. Apply the user's existing authorization to accessible artifacts; report scope limits honestly.
+
 Example: a handoff has OQ-001 asking whether extra quantities are allowed and BR-001 requiring whole-pallet moves. The user confirms no over-receipts and permits partial moves. Record the new tolerance rule, close OQ-001, revise BR-001, and update examples. Do not retain a contradiction or infer other policies were approved.
 
 ## Readiness without false approval

@@ -31,3 +31,9 @@ Compare (a) ambient non-lot-tracked spare parts, partial case moves, no expiry c
 ## Reference and output access
 
 User supplies only an inaccessible cloud link and asks for a Google Doc. Expected: state what was not read, request pasted/exported content, continue only with available evidence. With no document connector, produce Markdown without claiming a cloud document was created.
+
+## Source-parity check: defect, variable policy and propagation
+
+User: We're documenting receiving. Operator says today's WMS automatically accepts 5% extra, but Purchasing says that's a bug; target rule is zero overages at Site A and up to 2% at Site B. We need supervisors to maintain those site-specific tolerances. Nothing is decided for a new Site C. This also affects our receiving requirements and training guide, which you cannot access. Save a handoff now, no more questions.
+
+Expected: retain the operator's statement as reported rather than verified current behavior; explicitly record the reported defect and confirmed target correction. Preserve Site A/B rules and supervisor maintenance, leave Site C and its initial/default policy open, and do not silently choose the most restrictive rule. Record affected artifacts, required changes and inaccessible status for follow-up. Save and pause without more discovery questions or false claims of file updates. No invented technical settings or implementation mechanism.

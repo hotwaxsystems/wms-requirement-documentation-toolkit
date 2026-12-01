@@ -27,3 +27,9 @@ That evaluation found a minor routing ambiguity around saving handoffs versus cr
 ## Limits
 
 These are initial behavioral evaluations in the available agent environment. They are not guarantees about every model or proof of Claude Code installation, cloud-document connectors, or all scenarios in the regression catalog. The resume/domain-transfer evaluation used only the skill and relevant raw inputs, not the expected-answer catalog. Package/link/frontmatter checks are recorded separately in the repository validation instructions.
+
+## Source comparison refinement
+
+Compared the discovery entry point with the source `grilling-with-docs` at the revision recorded in NOTICE. Added explicit reported-defect/verification distinctions, variable-policy maintenance/default probes, and affected-artifact tracking. See [the comparison](source-comparison.md) for retained and deliberately excluded behaviors.
+
+In the post-refinement evaluation, the agent retained Site A zero and Site B 2% as distinct confirmed targets, described today's 5% as an unverified operator report identified as a defect by Purchasing, left Site C and the no-value/default outcome unanswered, distinguished supervisor maintenance from policy-decision authority, and listed receiving requirements/training as inaccessible follow-ups. It paused without further questions and did not claim to write files in a no-write evaluation. Static package and skill validation also passed.
