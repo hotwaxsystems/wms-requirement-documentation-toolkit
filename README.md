@@ -25,41 +25,22 @@ Normal flow: **discovery → review findings → handoff → requirements docume
 
 Discovery owns the working handoff; the writer owns the business-facing document. Both skills are included together. The writer selectively uses the discovery skill's domain references, so retain both sibling skill directories when installing.
 
-## Try it in Claude Code
+## Install as a plugin
 
-This repository contains a Claude Code plugin manifest. Clone it and load the local plugin for a session:
+The same two skills and supporting files are used across all platforms. Choose your agent's guide:
 
-```sh
-git clone https://github.com/hotwaxsystems/wms-requirement-documentation-toolkit.git
-claude --plugin-dir ./wms-requirement-documentation-toolkit
-```
+| Agent | Included packaging | Installation guide |
+| --- | --- | --- |
+| Codex | Portable manifest, OpenAI metadata, compatibility manifest and repository marketplace | [Codex](adapters/codex/README.md) |
+| Claude Code | Plugin manifest and self-hosted marketplace catalog | [Claude Code](adapters/claude/README.md) |
+| Cursor | Portable and Cursor manifests | [Cursor local plugin](adapters/cursor/README.md) |
+| Antigravity | Dedicated Antigravity manifest | [Antigravity](adapters/antigravity/README.md) |
 
-In that session, invoke:
+Keep the entire plugin folder intact; the skills share warehouse references. The `agents/openai.yaml` files provide Codex skill labels and starter prompts, not extra autonomous agents. Other hosts use their own skill interfaces.
 
-```text
-/wms-requirement-documentation-toolkit:wms-requirement-discovery
+The package includes no runtime hooks, MCP server, required API keys or installation scripts. No installer in this repository changes your settings automatically. Use the host's installation mechanism, then run the [post-install smoke test](adapters/smoke-test.md).
 
-We operate two warehouses receiving cases against ERP purchase orders.
-Help us discover receiving requirements. Use the notes I provide,
-ask one focused question at a time, and keep undecided policies open.
-```
-
-After reviewing the discovery findings:
-
-```text
-/wms-requirement-documentation-toolkit:creating-wms-requirement-documents
-
-Create a receiving requirements review draft from this handoff.
-Keep unresolved decisions in Open Questions. Save it as Markdown.
-```
-
-Use the actual path to your clone when launching from another directory. Plugin skills use the plugin namespace. This local-loading approach follows the [Claude Code plugin documentation](https://code.claude.com/docs/en/plugins/overview); see the [manifest reference](https://code.claude.com/docs/en/plugins/manifest-reference) for package structure. Claude Code must already be installed and configured. This is not an installation procedure for Claude web chat or Cowork.
-
-## Use in Codex or another skills-capable agent
-
-For Codex, place **both** skill folders under your project's `.agents/skills/` directory, retaining their contents and sibling layout. Start a new session and invoke `$wms-requirement-discovery` or `$creating-wms-requirement-documents`. Do not overwrite an existing installation without reviewing it. There is no Codex marketplace publication in this preview.
-
-For another agent, use its documented skill-loading mechanism for the two `SKILL.md` directories and keep supporting files accessible. If it cannot discover skills, ask it to read the intended `SKILL.md` and linked references explicitly. Compatibility depends on that agent's file access and instruction support; this is not a claim of universal compatibility.
+These guides describe repository/local installation, not acceptance into the platforms' official public catalogs. Host versions and organization policy may limit plugin installation.
 
 ## Example workflow
 
@@ -83,7 +64,7 @@ Markdown is the default output; no account, API key, document connector or separ
 
 ## Preview status and validation
 
-Version **0.1.0** is an initial preview. Discovery, writing, resuming and domain-transfer behavior have been evaluated with independent agent runs. Installation into Claude Code has not been exercised in this development environment; the local-loading instructions are documentation-backed. Test your selected agent and representative warehouse scenarios before wider use.
+Version **0.2.0** is an initial preview. Discovery, writing, resuming and domain-transfer behavior have been evaluated with independent agent runs. Portable, Cursor and Antigravity manifests have been checked against their published schemas. All platform metadata and local resource paths are checked together. Live installation in the four client applications has not been exercised in this development environment; follow the platform guide and smoke test before wider use.
 
 To check package structure, frontmatter, local links and templates:
 

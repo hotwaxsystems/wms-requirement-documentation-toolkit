@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create WMS Requirement Documents"
+  short_description: "Draft business requirements from warehouse discovery"
+  default_prompt: "Use $creating-wms-requirement-documents to create a warehouse requirements review draft from our notes."

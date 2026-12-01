@@ -1,0 +1,4 @@
+interface:
+  display_name: "WMS Requirement Discovery"
+  short_description: "Discover warehouse workflows, rules and exceptions"
+  default_prompt: "Use $wms-requirement-discovery to discover requirements for our warehouse operation."

@@ -19,17 +19,39 @@ def validate(root):
     for name in ('README.md', 'LICENSE', 'NOTICE'):
         if not (root / name).is_file():
             errors.append(f'Missing {name}')
-    manifest = root / '.claude-plugin/plugin.json'
-    try:
-        data = json.loads(manifest.read_text())
-        if data.get('name') != 'wms-requirement-documentation-toolkit':
-            errors.append('Plugin name mismatch')
-        if not re.fullmatch(r'\d+\.\d+\.\d+', data.get('version', '')):
-            errors.append('Missing or invalid plugin version')
-        if data.get('license') != 'Apache-2.0':
-            errors.append('Plugin license must match LICENSE')
-    except (OSError, ValueError) as exc:
-        errors.append(f'Unreadable plugin manifest: {exc}')
+    manifests = {}
+    for name in ('plugin.json', '.claude-plugin/plugin.json', '.codex-plugin/plugin.json',
+                 '.cursor-plugin/plugin.json', '.antigravity-plugin/plugin.json'):
+        try:
+            data = json.loads((root / name).read_text())
+            manifests[name] = data
+            if data.get('name') != 'wms-requirement-documentation-toolkit':
+                errors.append(f'{name}: plugin name mismatch')
+            if not re.fullmatch(r'\d+\.\d+\.\d+', data.get('version', '')):
+                errors.append(f'{name}: missing or invalid plugin version')
+            if data.get('license') != 'Apache-2.0':
+                errors.append(f'{name}: license must match LICENSE')
+        except (OSError, ValueError) as exc:
+            errors.append(f'Unreadable plugin manifest {name}: {exc}')
+    for name, data in manifests.items():
+        if data.get('version') != manifests.get('plugin.json', {}).get('version'):
+            errors.append(f'{name}: version mismatch with portable manifest')
+
+    for name in ('.agents/plugins/marketplace.json', '.claude-plugin/marketplace.json'):
+        try:
+            market = json.loads((root / name).read_text())
+            entries = market.get('plugins', [])
+            if len(entries) != 1 or entries[0].get('name') != 'wms-requirement-documentation-toolkit':
+                errors.append(f'{name}: missing toolkit marketplace entry')
+            for entry in entries:
+                source = entry.get('source')
+                target = source.get('path') if isinstance(source, dict) else source
+                if not isinstance(target, str) or not target.startswith('./'):
+                    errors.append(f'{name}: invalid marketplace path')
+                elif (root / target).resolve() != root:
+                    errors.append(f'{name}: marketplace path must target this plugin root')
+        except (OSError, ValueError) as exc:
+            errors.append(f'Unreadable marketplace {name}: {exc}')
 
     for name in SKILLS:
         path = root / 'skills' / name / 'SKILL.md'
@@ -49,6 +71,19 @@ def validate(root):
             errors.append(f'{name}: description needs a use trigger')
         if re.search(r'\b(?:TODO|TBD|FIXME)\b', text):
             errors.append(f'{name}: unfinished scaffold')
+        ui_path = path.parent / 'agents/openai.yaml'
+        try:
+            ui = ui_path.read_text()
+            for key in ('display_name', 'short_description', 'default_prompt'):
+                value = re.search(r'^  ' + key + r': "(.+)"$', ui, re.M)
+                if not value:
+                    errors.append(f'{name}: openai.yaml missing quoted {key}')
+                elif key == 'short_description' and not 25 <= len(value[1]) <= 64:
+                    errors.append(f'{name}: openai.yaml short_description length')
+                elif key == 'default_prompt' and '$' + name not in value[1]:
+                    errors.append(f'{name}: openai.yaml prompt must name skill')
+        except OSError:
+            errors.append(f'{name}: missing agents/openai.yaml')
 
     for path in root.rglob('*.md'):
         if '.git' in path.parts:

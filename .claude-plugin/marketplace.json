@@ -1,0 +1,14 @@
+{
+  "name": "hotwax-wms-requirements",
+  "owner": {
+    "name": "HotWax Systems"
+  },
+  "plugins": [
+    {
+      "name": "wms-requirement-documentation-toolkit",
+      "source": "./",
+      "description": "Discover warehouse business requirements and create reviewable WMS requirement documents using domain guides and templates.",
+      "version": "0.2.0"
+    }
+  ]
+}

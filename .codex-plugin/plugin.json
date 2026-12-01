@@ -1,0 +1,35 @@
+{
+  "name": "wms-requirement-documentation-toolkit",
+  "version": "0.2.0",
+  "description": "Discover warehouse business requirements and create reviewable WMS requirement documents using domain guides and templates.",
+  "author": {
+    "name": "HotWax Systems"
+  },
+  "repository": "https://github.com/hotwaxsystems/wms-requirement-documentation-toolkit",
+  "homepage": "https://github.com/hotwaxsystems/wms-requirement-documentation-toolkit",
+  "license": "Apache-2.0",
+  "keywords": [
+    "wms",
+    "warehouse",
+    "requirements",
+    "discovery",
+    "documentation"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "WMS Requirement Documentation Toolkit",
+    "shortDescription": "Discover and document warehouse business requirements",
+    "longDescription": "Guide WMS requirements discovery, preserve reviewed decisions in handoffs, and draft business-facing requirement documents using warehouse references and templates.",
+    "developerName": "HotWax Systems",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Discover receiving requirements for our warehouse",
+      "Create a requirements document from our warehouse discovery handoff"
+    ]
+  }
+}
