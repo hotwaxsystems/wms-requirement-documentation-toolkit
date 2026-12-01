@@ -2,17 +2,21 @@
 
 By **HotWax Systems**.
 
-Two AI agent skills, WMS domain guides and adaptable templates for discovering warehouse requirements and writing business-facing requirement documents.
+## Why we created this toolkit
 
-## What you can do
+If your organization is selecting a warehouse management system (WMS) or working with a vendor to implement one, you need to explain how your warehouse operates today, where the problems are, and what needs to change. A feature list alone cannot tell a vendor how you handle partial deliveries, damaged goods, replenishment shortages or picking exceptions. Clear requirements give vendors the context to explain how their solution would support your operation, what needs configuration or customization, and what their proposal includes.
 
-- Start from warehouse notes, meeting records, an existing handoff, or a conversation.
-- Work through one warehouse workflow at a time, with focused questions and concrete examples.
-- Distinguish current practice, confirmed target rules, suggestions and open decisions.
-- Save progress, resume later, and revise a policy without restarting discovery.
-- Produce a requirements review draft that explains business processes, rules, exceptions and acceptance examples.
+Preparing those documents takes time and structured discussion. Organizations may bring in consultants or business analysts to interview their teams and turn operational knowledge into written requirements. AI agents can help your own team do that work: you share your processes, challenges and existing notes, then work through the details in a focused conversation. The value comes from making the requirements specific to your operation and reviewing them with the people who own the work.
 
-The toolkit does not decide company policy, approve documents, claim vendor capabilities, or design a technical implementation. WMS references describe operating choices, not features every warehouse must require.
+We created this plugin to give those conversations a warehouse-specific structure. It combines WMS domain references, discovery guidance and document templates so an agent can ask relevant follow-up questions, clarify business rules and exceptions, and turn your answers into readable requirements. You can hold dedicated sessions for receiving, putaway, inventory counting, replenishment, picking and other workflows, then build a requirements document you can review internally and share with prospective vendors.
+
+## How it helps you
+
+Start with what you know. You can describe your operation in your own words or provide process documents, meeting notes and existing requirements. The discovery skill helps you work through one workflow at a time, using practical examples to uncover details that a broad feature checklist can miss.
+
+The plugin gives the agent guardrails for that work: keep current practice separate from desired behavior, clarify ambiguous terms, surface conflicting answers, and leave unanswered decisions open. It guides the agent to ask focused questions rather than assume every warehouse follows the same policies. Your team remains responsible for confirming the rules and reviewing the resulting document.
+
+Once you have reviewed the findings, the document-writing skill turns them into a business-facing draft covering the process, confirmed rules, relevant exceptions and acceptance examples. You can save the discussion as a handoff, resume in another session, and revise the requirements as decisions change. The result gives vendors a clearer basis for assessing fit, discussing gaps and proposing implementation work.
 
 ## The two skills
 
