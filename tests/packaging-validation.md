@@ -1,5 +1,18 @@
 # Multi-agent packaging validation
 
+## Running checks
+
+From the repository root, check package structure, skill frontmatter, interface metadata and local resource links:
+
+```sh
+python3 tests/validate_package.py
+python3 -m unittest discover -s tests -p 'test_validate_package.py'
+```
+
+For behavioral evaluation, use the raw inputs in [the scenario catalog](scenarios.md) in a fresh session, first without and then with the relevant skill. Review actual outputs for unsupported assumptions, scope errors, contradictions and unresolved decisions. Static validation does not establish behavior quality. Record actual results in [evaluation notes](evaluation-notes.md).
+
+## Recorded package checks
+
 Version 0.2.0 adds platform manifests and install guides without changing the two skills' business behavior.
 
 ## Checks performed

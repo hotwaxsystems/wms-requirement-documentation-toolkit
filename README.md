@@ -48,7 +48,7 @@ such as restarting the application or enabling the plugin.
 
 The agent needs file or terminal access to the target environment and permission to install there. A chat that cannot access your computer can explain the steps but cannot perform the local installation. Client installation, sign-in, organization restrictions or a restart may require your action.
 
-Packaging checks have passed, but live installation across these applications has not yet been verified. Ask the installing agent to run the [post-install smoke test](adapters/smoke-test.md) before reporting the plugin ready to use.
+After installation, ask the agent to run the [post-install smoke test](adapters/smoke-test.md) to confirm both skills and their supporting files are accessible in your environment.
 
 ### Install using the platform guide
 
@@ -179,18 +179,6 @@ Read the fictional [receiving conversation](examples/receiving-discovery.md), [h
 - [Behavioral scenarios](tests/scenarios.md) and [initial evaluation notes](tests/evaluation-notes.md).
 
 Markdown is the default output; no account, API key, document connector or separate discovery toolkit is required by this plugin. Connected document tools can be used when available and authorized. The plugin includes no runtime hooks, MCP servers or code-execution helpers.
-
-## Preview status and validation
-
-Version **0.2.1** is an initial preview. Discovery, writing, resuming and domain-transfer behavior have been evaluated with independent agent runs. Portable, Cursor and Antigravity manifests have been checked against their published schemas. All platform metadata and local resource paths are checked together. Live installation in the four client applications has not been exercised in this development environment; follow the platform guide and smoke test before wider use.
-
-To check package structure, frontmatter, local links and templates:
-
-```sh
-python3 tests/validate_package.py
-```
-
-For behavioral evaluation, use the raw inputs in `tests/scenarios.md` in a fresh session, first without and then with the relevant skill. Review actual outputs for unsupported assumptions, scope errors, contradictions and missing decisions. Static validation cannot establish behavior quality.
 
 ## Scope
 
