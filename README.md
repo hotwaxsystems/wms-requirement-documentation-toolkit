@@ -67,16 +67,108 @@ The package includes no runtime hooks, MCP server, required API keys or installa
 
 These guides describe repository/local installation, not acceptance into the platforms' official public catalogs. Host versions and organization policy may limit plugin installation.
 
-## Example workflow
+## How to use it: a receiving example
 
-1. Provide your business goal and available process notes. If a cloud link cannot be read, export or paste the relevant content.
-2. Select a capability, such as receiving. The agent reads the relevant guide, summarizes known information and asks about consequential gaps.
-3. Review the workflow, rules and examples. The agent preserves unresolved decisions instead of deciding them for you.
-4. Say “Save the handoff and pause” to preserve the next question and reviewed context.
-5. Provide the handoff to the writing skill to create the requirements document.
-6. Review it with the responsible business people. Return with changed answers to revise the affected rules and examples.
+The prompts and warehouse below are fictional examples. Replace the operating details with your own; the example policies are not recommendations for every warehouse. Supply notes, documents or a handoff when available. If the agent cannot open a cloud link, provide an export or paste the relevant text.
 
-Start with the fictional [receiving conversation](examples/receiving-discovery.md), [handoff](examples/receiving-handoff.md), and [resulting requirements](examples/receiving-requirements.md). The [perishable contrast](examples/perishable-contrast.md) shows how different goods lead to different questions, without turning one example's policy into a universal requirement.
+### 1. Start discovery
+
+Select `wms-requirement-discovery` using your application's skill menu or command, then send:
+
+```text
+Use wms-requirement-discovery to help document our receiving requirements.
+
+We operate two warehouses handling ambient, non-perishable spare parts.
+Goods arrive against purchase orders created in our ERP.
+Receiving staff scan product barcodes and enter quantities in cases.
+We do not need lot, serial or expiry tracking for these goods.
+Our goal is to prevent unauthorized extra receipts and reconcile accepted
+quantities with Purchasing.
+
+Start with receiving only. Read the notes I provide, summarize what is known,
+and ask one focused question at a time. Explain unfamiliar choices with examples.
+Keep current practice separate from confirmed future requirements.
+Do not invent policies or start technical solution design.
+```
+
+For exact invocation syntax, use the [Codex](adapters/codex/README.md), [Claude Code](adapters/claude/README.md), [Cursor](adapters/cursor/README.md), or [Antigravity](adapters/antigravity/README.md) guide. Naming a skill in ordinary text does not itself prove the host loaded it; confirm it is available after installation.
+
+### 2. Answer and review the workflow
+
+The agent might ask what happens when a delivery exceeds the purchase order quantity, including earlier partial deliveries. An example business answer is:
+
+```text
+Across all deliveries, accepted cases must not exceed the PO quantity.
+Purchasing must amend the PO before extra quantities can be posted.
+Receiving staff cannot override that limit. Both warehouses follow this rule.
+We have not decided how to handle the excess goods physically; keep that open.
+```
+
+Expect focused follow-ups on relevant gaps, such as damaged goods, case conversions and ERP reconciliation. The agent should summarize the process and rules for your review. Correct it when needed; an unanswered question should remain open rather than become a default policy.
+
+### 3. Save progress or pause
+
+```text
+Save a receiving discovery handoff as receiving-handoff.md in our working folder
+and pause. Include confirmed rules, terminology, unresolved questions,
+reviewed scope and the next question. Do not mark the requirements approved.
+```
+
+If the agent cannot save files, ask it to provide the handoff inline and save that text yourself. A handoff preserves the conversation for another session; it is not the final business requirements document.
+
+### 4. Resume with an answer
+
+In a new session, supply the saved handoff and select the discovery skill again:
+
+```text
+Continue WMS requirement discovery from the attached receiving-handoff.md.
+Do not restart the interview or re-ask settled questions.
+
+We now confirm that Purchasing decides whether excess goods are returned
+or held pending a PO amendment. Update the relevant process and open questions,
+preserve existing IDs, then continue with the next unresolved receiving question.
+```
+
+The new answer should be merged into the handoff, with resolved questions removed and unrelated open decisions preserved. A change to a reviewed baseline should follow your revision preference.
+
+### 5. Create the requirements document
+
+When you want a business-facing draft, select `creating-wms-requirement-documents` and provide the latest handoff:
+
+```text
+Use creating-wms-requirement-documents with the attached receiving handoff.
+Create a business-facing receiving requirements review draft in Markdown,
+saved as receiving-requirements.md in our working folder.
+
+Describe the business need, actors, confirmed rules, process, relevant exceptions
+and concrete acceptance examples. Keep unresolved decisions in Open Questions.
+Avoid repeating requirements or introducing technical architecture.
+Do not claim approval or fill missing rules with assumptions.
+```
+
+If your notes are already sufficiently complete, you can start with this skill directly. Google Docs or Word output depends on the tools available to your agent; Markdown requires no document connector.
+
+For the confirmed quantity rule, a proposed acceptance example could use a PO for 100 cases, a first receipt of 60, and a later delivery of 41. The extra case cannot be posted before Purchasing amends the PO. The document should not invent a damage-disposition or inspection policy merely to finish the example.
+
+### 6. Review and revise
+
+Review the draft with the people who own the workflow. To apply a changed decision, supply the current document and handoff:
+
+```text
+Revise the receiving requirements and handoff with this confirmed change:
+Site B may accept up to 2% above the ordered quantity, calculated cumulatively
+across receipts. Site A keeps zero tolerance.
+
+Preserve existing IDs and unrelated text. Update affected rules and acceptance
+examples, identify any newly unanswered decisions, and list other documents
+that need follow-up. Do not assume rounding or exception-approval rules.
+```
+
+Repeat discovery and writing for the next relevant workflow, such as putaway or replenishment. Do not treat unreviewed workflows as approved or excluded.
+
+### See complete worked examples
+
+Read the fictional [receiving conversation](examples/receiving-discovery.md), [handoff](examples/receiving-handoff.md), and [resulting requirements](examples/receiving-requirements.md). The [perishable contrast](examples/perishable-contrast.md) shows how different goods lead to different questions without turning one example's policy into a universal requirement.
 
 ## Included material
 
