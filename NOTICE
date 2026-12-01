@@ -1,0 +1,15 @@
+WMS Requirement Documentation Toolkit
+Copyright 2026 HotWax Systems
+
+This toolkit adapts requirements-discovery, domain-clarification, handoff and
+business-documentation methods from HotWax Systems' Discovery To Design Toolkit:
+https://github.com/hotwaxsystems/delivery-team-skills/tree/main/discovery-to-design-toolkit
+Reviewed source revision: 1d3274327a178d5000867ccaada889fe1b0eab38
+That repository is distributed under the Apache License, Version 2.0.
+
+The source toolkit acknowledges Matt Pocock's skills repository as inspiration:
+https://github.com/mattpocock/skills
+
+Changes in this toolkit include a requirements-only two-skill workflow, new
+vendor-neutral WMS discovery references, portable templates and fictional examples.
+No customer documents or customer-specific operating policies are bundled.

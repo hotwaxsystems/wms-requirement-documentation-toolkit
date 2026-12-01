@@ -1,0 +1,29 @@
+# Evaluation notes
+
+These notes record development checks, not a claim that every agent or installation has been tested.
+
+## Discovery baseline
+
+An independent agent received the conflict-and-approval scenario without the new skill. It correctly refused to label the result approved and retained the overage conflict. However, it wrote inferred controls as mandatory requirements, including "Unrecognized labels ... must be flagged ... before ... putaway", an explicit case-to-unit conversion, and pallet identifiers before putaway. It produced a full draft without first resolving the priority policy conflict.
+
+The discovery skill therefore separates reported facts, confirmed target rules, suggestions and questions; requires one focused question for an unresolved decision; and explicitly prevents common controls from becoming requirements merely because they are plausible.
+
+## Discovery with skill
+
+The same scenario produced a review draft labeling the reported operation and target-confirmation gaps, kept the overage conflict explicit, did not assume FEFO or whole-pallet restrictions, and ended with one focused overage-policy question. All referenced discovery resources were readable. The writer was not yet present during this first check and was correctly reported as unavailable.
+
+## Writing baseline and with-skill result
+
+An independent agent without the writing skill kept the 5% policy unapproved and avoided selecting Kafka. However, it repeated the receiving behavior in a functional table, workflow and acceptance list, added an authorized-release control without a confirmed authority, and retained a Technical Design Considerations section in the business document.
+
+With the writing skill, it created a 600-word Markdown review draft. It separated rules, process and checks; kept the 5% policy and expiry questions unresolved; omitted Kafka and schema proposals; and retained the known inspection handoff without inventing a release role or a detailed availability policy. Some questions grouped several related exceptions, which is acceptable in a document; live discovery still asks focused questions.
+
+## Resume and domain-transfer check
+
+A third independent evaluation preserved BR-001 while changing whole-pallet-only to permitted partial moves, recorded cumulative zero-overage as BR-002, removed resolved OQ-001, retained unanswered damage authority, and paused without restarting discovery. It identified disposition of excess physical goods as still undecided. In an unrelated spare-parts picking scenario it asked about order readiness without importing the previous receiving session or lot/expiry controls.
+
+That evaluation found a minor routing ambiguity around saving handoffs versus creating business documents. The discovery entry point was clarified: discovery owns handoff updates; the writing skill owns business-facing requirements.
+
+## Limits
+
+These are initial behavioral evaluations in the available agent environment. They are not guarantees about every model or proof of Claude Code installation, cloud-document connectors, or all scenarios in the regression catalog. The resume/domain-transfer evaluation used only the skill and relevant raw inputs, not the expected-answer catalog. Package/link/frontmatter checks are recorded separately in the repository validation instructions.

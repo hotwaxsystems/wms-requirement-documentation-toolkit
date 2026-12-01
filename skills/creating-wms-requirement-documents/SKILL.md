@@ -1,0 +1,34 @@
+---
+name: creating-wms-requirement-documents
+description: Use when drafting, reviewing, or revising business-facing warehouse or WMS requirements from discovery handoffs, process notes, existing documents, or sufficiently complete source material.
+---
+
+# Creating WMS Requirement Documents
+
+Write what the warehouse business needs and why, with clear processes, rules and examples. Produce a reviewable document, not a proposed implementation or a vendor capability claim.
+
+## Ground the document
+
+Read the supplied material and existing document before drafting or editing. Use a requirements handoff when provided; do not force users through discovery again when the material is sufficient. State unavailable inputs rather than pretend to read them.
+
+Separate current practice, confirmed target behavior, proposals and unresolved questions. Do not infer approval, roles, tolerances, dates, volumes, expiry policy, security thresholds or product availability. When important details are missing, ask focused questions or produce the requested review draft with explicit Open Questions. Do not refuse all drafting because some policies remain undecided.
+
+Read [document structure](references/document-structure.md), [writing and review](references/writing-and-review.md), and the [document template](assets/requirements-document.md). For warehouse interpretation or coverage gaps, selectively use the shared [domain index](../wms-requirement-discovery/references/domain-index.md); those guides suggest questions, not requirements. Both skill directories ship together in this toolkit.
+
+## Draft or revise
+
+1. State business outcome, scope and relevant stakeholders. Distinguish sponsors, operational actors and downstream consumers.
+2. Write confirmed policies once in Core Business Rules. Describe actor-led work in Business Process Story, referencing a rule when useful instead of restating it as another requirement.
+3. Add exceptions only when they contribute distinct behavior. Capture measurable acceptance examples against the relevant activity/rule; label unagreed checks as proposed.
+4. Include business requirements for handoffs, access, devices, reporting, performance or delivery rights when selected. Preserve explicitly supplied technical constraints as constraints, not as an invented design. Omit technical proposals such as queues, tables and APIs from the business document; retain them separately in working context if needed.
+5. Use Open Questions for unresolved choices or conflicting evidence. State who must decide only when known. Do not bury a proposed policy in normative prose and qualify it only afterward.
+
+Keep stable IDs on revision. When a confirmed answer changes, merge it into the affected rule, process, example and scope; remove the resolved question. Preserve unrelated text. Report unavailable dependent artifacts as follow-ups rather than claim to update them.
+
+## Deliver and verify
+
+Use the requested format and location. Markdown is the connector-free default; use a document tool only when available and authorized. Never claim a Google Doc, diagram, link, approval or update that was not actually created or verified. Diagrams are optional; a plain business process remains usable without a rendering tool.
+
+Check contradictions, duplication, scope, quantities/units, product/site applicability, unresolved decisions and traceability to supplied facts. Describe the result as a review draft unless approval is explicitly established. State remaining business decisions concisely outside the document as well.
+
+When discovery is needed, offer the companion `wms-requirement-discovery` skill or ask the missing question directly. No other plugin is required.

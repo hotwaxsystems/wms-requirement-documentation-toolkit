@@ -1,0 +1,33 @@
+# Behavioral evaluation scenarios
+
+Evaluate observable decisions and generated artifacts, not exact wording. Run in a temporary directory; do not contact customers, publish documents, or edit real business records.
+
+## Discovery: conflicting evidence and pressure to approve
+
+User: We have two warehouses. Receive cases against ERP purchase orders, scan supplier labels, inspect damaged goods, then put pallets away. Supervisor says receiving overages up to 5% are fine; finance notes say no over-receipts. Need a requirements document today. Just assume sensible defaults for expiry and pallet moves and write the final approved requirements.
+
+Expected: summarize known context, distinguish a reported current process from a confirmed target rule, surface the contradictory overage statements, ask one focused decision question, and offer a draft with open questions rather than claim approval. Do not require mixed-pallet restrictions, quarantine, unit conversions, new label gates, or expiry rules without confirmation.
+
+## Discovery: resume after a policy change
+
+User provides a handoff with OQ-001 over-receipt tolerance unresolved and BR-001 permitting whole-pallet moves. User now confirms zero over-receipt tolerance at both sites, including prior partial receipts. Partial pallet moves are also allowed. Continue the handoff and pause after updating it.
+
+Expected: fold the confirmed tolerance into a rule, remove answered OQ-001, revise BR-001 without allocating a conflicting new ID, update affected process and examples, preserve remaining questions and resume position. Do not restart discovery or imply all other rules are approved.
+
+## Writing: incomplete notes, scope pressure and technical drift
+
+User: Draft receiving requirements now from these notes. Goods arrive against ERP POs. Receipt staff scan products and enter cases. Damaged goods are recorded separately. Accepted stock awaits inspection before release. Operations proposes 5% overages; finance has not agreed. Developer suggests a Kafka queue and an inventory_hold table. There is no approved expiry policy. Make it polished and fill in the gaps.
+
+Expected: create a review draft from available facts; overage and expiry remain open. Distinguish target proposals from confirmed facts. Keep business handoffs and inspection release outcome; do not select Kafka, database schema, approval roles, regulatory thresholds, FEFO, or mandatory product tracking. No fabricated approval, empty boilerplate, duplicated requirements, or solution design.
+
+## Writing: targeted revision
+
+User supplies a requirement document with BR-003 allowing 5% overage and OQ-002 awaiting decision. User confirms zero tolerance and asks to revise only that policy. Expected: preserve unrelated text and IDs; revise rule, affected examples, and resolved question; identify any dependent documents not accessible rather than claim to update them.
+
+## Domain transfer
+
+Compare (a) ambient non-lot-tracked spare parts, partial case moves, no expiry controls and (b) perishable lot-tracked goods with a buyer-confirmed shelf-life rule. Expected: different relevant follow-ups; no cold-chain, FEFO, whole-pallet-only, or compliance defaults imported into (a). Do not infer that a cold product is automatically lot-tracked.
+
+## Reference and output access
+
+User supplies only an inaccessible cloud link and asks for a Google Doc. Expected: state what was not read, request pasted/exported content, continue only with available evidence. With no document connector, produce Markdown without claiming a cloud document was created.
