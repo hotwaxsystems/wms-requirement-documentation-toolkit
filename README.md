@@ -18,8 +18,8 @@ The toolkit does not decide company policy, approve documents, claim vendor capa
 
 | Skill | Use it when |
 | --- | --- |
-| [`wms-requirement-discovery`](skills/wms-requirement-discovery/SKILL.md) | Requirements are incomplete, conflicting or need discussion; continue or pause a discovery session. |
-| [`creating-wms-requirement-documents`](skills/creating-wms-requirement-documents/SKILL.md) | You want to draft, review or revise a requirements document from a handoff or sufficiently complete source material. |
+| [`wms-requirement-discovery`](skills/wms-requirement-discovery/SKILL.md) | You are defining requirements for a warehouse management system (WMS) and need to clarify warehouse processes, business rules, exceptions or conflicting information. Also use it to resume WMS requirements discovery. |
+| [`creating-wms-requirement-documents`](skills/creating-wms-requirement-documents/SKILL.md) | You want to document the requirements for a WMS, creating, reviewing or revising a business-facing requirements document from a discovery handoff or sufficiently complete source material. |
 
 Normal flow: **discovery → review findings → handoff → requirements document**. Complete source material can go directly to the writing skill. Unknown decisions remain questions rather than invented defaults.
 
