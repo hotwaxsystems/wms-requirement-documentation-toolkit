@@ -14,9 +14,24 @@ We created this plugin to give those conversations a warehouse-specific structur
 
 Start with what you know. You can describe your operation in your own words or provide process documents, meeting notes and existing requirements. The discovery skill helps you work through one workflow at a time, using practical examples to uncover details that a broad feature checklist can miss. It clarifies the as-is process, challenges in that process, confirmed to-be needs and wish-list ideas still under consideration, preserving those distinctions in the handoff and requirements document.
 
+**Expect a conversation, not just a document generated from your first prompt.** The agent will ask you focused questions about how work happens, what goes wrong and what you want to change. It reads the information you provide first, then asks about missing or conflicting details, normally one question at a time. You answer from your operational knowledge, correct its understanding and review the findings. If you do not know an answer, it can remain an open question for the relevant person to resolve.
+
 The plugin gives the agent guardrails for that work: keep current practice separate from desired behavior, clarify ambiguous terms, surface conflicting answers, and leave unanswered decisions open. It guides the agent to ask focused questions rather than assume every warehouse follows the same policies. Your team remains responsible for confirming the rules and reviewing the resulting document.
 
 Once you have reviewed the findings, the document-writing skill turns them into a business-facing draft covering the process, confirmed rules, relevant exceptions and acceptance examples. You can save the discussion as a handoff, resume in another session, and revise the requirements as decisions change. The result gives vendors a clearer basis for assessing fit, discussing gaps and proposing implementation work.
+
+## Plan one focused session per domain
+
+We recommend a separate discovery session for each business domain, rather than discussing the entire warehouse in one conversation. For example:
+
+- **Receiving:** Expected deliveries, quantity checks, damage, inspection and receipt completion.
+- **Fulfillment:** Order readiness, picking, packing, shipping and exceptions. Split this into smaller sessions if the process is complex.
+- **Procurement:** Supplier and purchase-order processes, approvals and receiving handoffs, where these belong in your scope.
+- **Other relevant domains:** Putaway, replenishment, inventory counting, returns or assembly.
+
+Start each session by naming its domain and providing the relevant notes. Bring in the people who know that work. Ask the agent to save a handoff when you pause or finish, then use it to create that domain's requirements document. A complex domain can span several sessions; resume from its latest handoff instead of starting over.
+
+Discuss neighboring domains only enough to clarify the handoff and responsibilities, then record follow-up questions for their own sessions. Share relevant definitions and confirmed cross-domain rules with subsequent sessions. Once the domain documents are ready, ask the document-writing skill to assemble or review the complete pack for consistent terminology, connected processes and conflicting rules.
 
 ## The two skills
 
